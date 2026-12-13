@@ -118,7 +118,7 @@ Using the Neo pen to rewrite the rules.
 ## Connect with Me
 
 - 🎛️ HelpenX: [HelpenX Hub](https://helpenx.com/)
-- 📧 Email: [helpenx@gmail.com](mailto:helpenx+github@gmail.com)
+- 📧 Email: [neopen.dev@gmail.com](mailto:neopen.dev@gmail.com)
 - 🌐 Blog: [pengline.cn](https://pengline.cn/)
 - 🛠️ Tools: [helpoke.com](https://helpoke.com/)
 - 💼 GitHub: [github.com/neopen](https://github.com/neopen)
